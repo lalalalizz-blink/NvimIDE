@@ -1,0 +1,8 @@
+# cache / runtime
+*.swp
+*.swo
+*.log
+*.tmp
+
+# lazy cache (optional)
+lazy-lock.json
